@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Generator Popup</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        label { display: block; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Email Generator</h1>
+    <label for="email-type">Select Email Type:</label>
+    <select id="email-type">
+        <option value="formal">Formal</option>
+        <option value="informal">Informal</option>
+    </select>
+    <label for="tone">Select Tone:</label>
+    <select id="tone">
+        <option value="friendly">Friendly</option>
+        <option value="professional">Professional</option>
+        <option value="persuasive">Persuasive</option>
+    </select>
+    <label for="subject">Subject:</label>
+    <input type="text" id="subject" placeholder="Enter subject here">
+    <label for="body">Email Body:</label>
+    <textarea id="body" rows="10" placeholder="Enter your email body here..."></textarea>
+    <button id="generate">Generate Email</button>
+    <script>
+        document.getElementById('generate').addEventListener('click', function() {
+            const emailType = document.getElementById('email-type').value;
+            const tone = document.getElementById('tone').value;
+            const subject = document.getElementById('subject').value;
+            const body = document.getElementById('body').value;
+            // This is where you would add functionality to handle email generation.
+            console.log(`Email Type: ${emailType}, Tone: ${tone}, Subject: ${subject}, Body: ${body}`);
+        });
+    </script>
+</body>
+</html>
